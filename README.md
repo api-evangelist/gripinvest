@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Gripinvest is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Gripinvest is a venture capital firm that invests in early-stage technology startups, providing capital and strategic support to help founders scale their businesses. The firm focuses on sectors such as fintech, healthtech, and SaaS, aiming to generate high returns for its investors while fostering innovation. Gripinvest operates primarily in India, offering a platform for investors to diversify their portfolios through curated investment opportunities in promising startups.
 
-**Areas:** Company
+**Areas:** Venture Capital · Investment · Startup · Fintech · Healthtech
 
 ## Gripinvest on APIs.io
 
@@ -86,11 +86,13 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/gripinvest)
+- [Website](https://www.gripinvest.in)
+- [Documentation](https://apidocs.gripinvest.in/)
+- [Blog](https://www.gripinvest.in/blog)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
